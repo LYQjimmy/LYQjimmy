@@ -16,7 +16,7 @@ Space systems and avionics · Embedded systems and communication · AI-assisted 
 | STM32 Engineering Learning | GPIO, buttons, flashing, debugging, and two-board UART practice. |
 | AI Git Governance | Local policy checks and review workflows for AI-assisted development. |
 | My Schedule Assistant | Turning activity messages into schedules users can review and confirm. |
-| EE Exploration Lab | Structured experiment records, backup, and reporting. |
+
 
 
 **Hands-on tools and interfaces:** `STM32CubeIDE` `STM32CubeProgrammer` `ST-LINK` `GPIO` `UART` `Git / GitHub`
