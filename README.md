@@ -18,11 +18,6 @@ Space systems and avionics · Embedded systems and communication · AI-assisted 
 | My Schedule Assistant | Turning activity messages into schedules users can review and confirm. |
 | EE Exploration Lab | Structured experiment records, backup, and reporting. |
 
-## Engineering Experience
-
-- Hands-on practice with STM32F407, NUCLEO-L476RG, ST-LINK, wiring, firmware flashing, and UART communication under club guidance.
-- Participation in problem definition, requirements, technical documentation, product testing, issue reporting, and development coordination.
-- AI-assisted development across research, implementation, debugging, tests, and documentation. Individual and team responsibilities will be stated in project materials as they are approved for publication.
 
 **Hands-on tools and interfaces:** `STM32CubeIDE` `STM32CubeProgrammer` `ST-LINK` `GPIO` `UART` `Git / GitHub`
 
